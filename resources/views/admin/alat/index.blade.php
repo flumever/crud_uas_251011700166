@@ -1,4 +1,3 @@
-```blade
 @extends('layouts.admin')
 
 @section('content')
@@ -25,7 +24,7 @@
                         <td>{{ $item->kode }}</td>
                         <td>
                             <div class="thumb">
-                                @include('partials.foto')
+                                @include('partials.foto', ['a' => $item])
                             </div>
                         </td>
                         <td>{{ $item->nama_alat }}</td>
@@ -60,4 +59,3 @@
     </dialog>
 @endsection
 
-```

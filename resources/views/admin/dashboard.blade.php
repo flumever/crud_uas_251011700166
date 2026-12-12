@@ -1,4 +1,3 @@
-```blade
 @extends('layouts.admin')
 
 @section('content')
@@ -63,7 +62,7 @@
                 <tbody>
                     @foreach ($terbaru as $item)
                         <tr>
-                            <td class="thumb">@include('partials.foto')</td>
+                            <td class="thumb">@include('partials.foto', ['a' => $item])</td>
                             <td>{{ $item->nama_alat }}</td>
                             <td>{{ $item->merk }}</td>
                             <td>{{ $item->status }}</td>
@@ -78,4 +77,3 @@
     </div>
 @endsection
 
-```

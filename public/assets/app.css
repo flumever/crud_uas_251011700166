@@ -41,3 +41,14 @@ main .panel{background:transparent;padding:.5rem 0}.frame{border:0;outline:0;bac
 .card-price{color:var(--amber);font-weight:700;font-size:1.1rem}
 .row.cards{--bs-gutter-x:2rem;--bs-gutter-y:3.5rem}
 @media(max-width:767px){.row.cards{--bs-gutter-x:1rem;--bs-gutter-y:2.5rem}.card-name{font-size:1.15rem}}
+
+.btn-logout,.btn-logout:hover{background:#A8321F;color:#fff;border:0}
+
+/* dashboard kartu */
+.side~main .panel{background:#FCF9F2;border-radius:16px;padding:1.5rem;box-shadow:0 8px 24px #2b1d1412}
+.side~main .frame{background:#EDE3CF;border-radius:18px;padding:1.75rem 2rem}
+.side~main .stat{border-top:4px solid #C85A28;height:100%}
+.side~main .stat b{font-size:3rem;line-height:1.1;margin-top:.25rem}
+.side~main>.row,.side~main>.panel{margin-top:1.25rem!important}
+.side~main .bar{height:8px;background:#EDE3CF;margin:.25rem 0 .9rem}
+.side~main h2{margin-bottom:1rem}
