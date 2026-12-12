@@ -1,0 +1,1 @@
+<div class="row g-3 my-2 spec">@foreach(['ID alat'=>$alat->kode,'Jenis'=>$alat->jenis,'Merk'=>$alat->merk,'Kondisi'=>$alat->kondisi,'Status'=>$alat->status,'Harga'=>$alat->rupiah,'Tahun beli'=>$alat->tahun_beli ?: '-'] as $k=>$v)<div class="col-6 col-lg-4"><small>{{ $k }}</small><b>{{ $v }}</b></div>@endforeach</div><p class="fs-5 mt-3">{{ $alat->deskripsi }}</p>
